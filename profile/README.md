@@ -7,7 +7,7 @@ Lernilo is the next-generation app for learning Esperanto.
 * **Optimized learning using FSRS**: Lernilo uses the
   [Free Spaced Repetition Scheduling](https://github.com/open-spaced-repetition/free-spaced-repetition-scheduler)
   algorithm for efficient long-term memory training.
-* **More than just vocabulary**: Over 23,000 sentences from public sources are included to ensure effective
+* **More than just vocabulary**: Over 400,000 sentences from public sources are included to ensure effective
   context-based learning.
 * **Always free**: Lernilo will always remain free for all users.
 
